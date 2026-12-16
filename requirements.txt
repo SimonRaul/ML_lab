@@ -12,3 +12,5 @@ anywidget>=0.9.0
 imbalanced-learn>=0.12.0
 jupyter>=1.0.0
 ipykernel>=6.29.0
+statsmodels>=0.14.0
+torch>=2.1.0
